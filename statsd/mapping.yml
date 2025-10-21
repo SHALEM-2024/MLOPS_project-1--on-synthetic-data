@@ -1,0 +1,16 @@
+mappings:
+  # our custom KPIs (we’ll emit these from the DAG)
+  - match: "mlops.f1_macro"
+    name: mlops_f1_macro
+    type: gauge
+
+  - match: "mlops.valid_ratio"
+    name: mlops_valid_ratio
+    type: gauge
+
+  # per-feature PSI: we emit "mlops.psi.<feature>"
+  - match: "mlops.psi.*"
+    name: mlops_psi
+    labels:
+      feature: "$1"
+    type: gauge

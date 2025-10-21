@@ -1,0 +1,5 @@
+feature,psi,flag
+trip_distance,0.1085220572281245,ok
+passenger_count,0.003890558760967867,ok
+pickup_hour,0.041245895232196475,ok
+pickup_dow,0.09891804091023129,ok

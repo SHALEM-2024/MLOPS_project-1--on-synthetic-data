@@ -1,0 +1,13 @@
+pandas==2.2.2
+scikit-learn
+mlflow
+boto3==1.34.*
+fsspec==2024.6.1
+s3fs==2024.6.1
+requests==2.32.3
+python-dateutil
+fastparquet
+hyperopt
+xgboost
+statsd==4.0.1
+
